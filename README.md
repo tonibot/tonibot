@@ -1,9 +1,9 @@
 <p align="center"><img src="./images/cyber-mercury.jpg" width="1024"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/fasxzt/fasxzt?style=for-the-badge&color=000000&labelColor=000000">
-  <img src="https://img.shields.io/github/forks/fasxzt/fasxzt?style=for-the-badge&color=000000&labelColor=000000">
-  <img src="https://img.shields.io/github/followers/fasxzt?style=for-the-badge&color=000000&labelColor=000000">
+  <img src="https://img.shields.io/github/stars/tonibot/tonibot?style=for-the-badge&color=000000&labelColor=000000">
+  <img src="https://img.shields.io/github/forks/tonibot/tonibot?style=for-the-badge&color=000000&labelColor=000000">
+  <img src="https://img.shields.io/github/followers/tonibot?style=for-the-badge&color=000000&labelColor=000000">
 </p>
 
 <h3 align="center">Know About Me?</h3>
@@ -26,7 +26,7 @@ I am currently developing projects that combine programming, interface design an
 
 <div align="center">
 
-[![nucleaAI](https://img.shields.io/badge/nucleaAI-000000?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/fasxzt/nucleaAI-v2) [![safeHer](https://img.shields.io/badge/safeHer-000000?style=for-the-badge&logo=javascript&logoColor=white)](https://github.com/fasxzt/safeHer)
+[![nucleaAI](https://img.shields.io/badge/nucleaAI-000000?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/tonibot/nucleaAI-v2) [![safeHer](https://img.shields.io/badge/safeHer-000000?style=for-the-badge&logo=javascript&logoColor=white)](https://github.com/tonibot/safeHer)
 
 </div>
 
@@ -53,15 +53,15 @@ I am currently developing projects that combine programming, interface design an
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats-two-mocha.vercel.app/api?username=fasxzt&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ffffff&text_color=cccccc" />
+  <img src="https://github-readme-stats-two-mocha.vercel.app/api?username=tonibot&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ffffff&text_color=cccccc" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=fasxzt&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff" />
+  <img src="https://streak-stats.demolab.com/?user=tonibot&theme=dark&hide_border=true&background=00000000&ring=ffffff&fire=ffffff" />
 </p>
 
 <p align="center">
-  <img src="https://topezeira-nu.vercel.app/graph?username=fasxzt&theme=react-dark&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&radius=10&hide_title=true&days=60" />
+  <img src="https://topezeira-nu.vercel.app/graph?username=tonibot&theme=react-dark&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&radius=10&hide_title=true&days=60" />
 </p>
 
 <blockquote>
